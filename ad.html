@@ -1,0 +1,659 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arun Kumar ❤️ Keerthana Devi | Wedding Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #c45d7b;
+  --dark-pink: #963c5b;
+  --light-pink: #fff3f6;
+  --gold: #c9a44c;
+  --dark-gold: #94722d;
+  --text: #63434d;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fffafa;
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+header {
+  background: rgba(255,255,255,0.96);
+  padding: 15px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #ead4bd;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  color: var(--dark-pink);
+  font-family: 'Great Vibes', cursive;
+  font-size: 30px;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: var(--pink);
+}
+
+.hero {
+  min-height: 620px;
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(135deg, #fff0f4, #fffaf1, #fce5eb);
+  border-bottom: 5px double var(--gold);
+  position: relative;
+}
+
+.hero::before,
+.hero::after {
+  content: "✿";
+  position: absolute;
+  color: #d9b45f;
+  font-size: 75px;
+  opacity: 0.35;
+}
+
+.hero::before {
+  top: 35px;
+  left: 7%;
+}
+
+.hero::after {
+  bottom: 35px;
+  right: 7%;
+}
+
+.small-title {
+  color: var(--dark-gold);
+  letter-spacing: 5px;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: 'Great Vibes', cursive;
+  color: var(--dark-pink);
+  font-size: clamp(55px, 9vw, 95px);
+  font-weight: normal;
+  line-height: 1.3;
+}
+
+.hero .and {
+  font-family: 'Great Vibes', cursive;
+  color: var(--gold);
+  font-size: 50px;
+  margin: 5px;
+}
+
+.hero p {
+  margin-top: 25px;
+  line-height: 2;
+  font-size: 15px;
+}
+
+.gold-line {
+  width: 100px;
+  height: 2px;
+  background: var(--gold);
+  margin: 25px auto;
+}
+
+.date-text {
+  color: var(--dark-pink);
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  letter-spacing: 2px;
+}
+
+section {
+  padding: 75px 7%;
+  text-align: center;
+}
+
+.section-title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 52px;
+  color: var(--dark-pink);
+  font-weight: normal;
+}
+
+.section-subtitle {
+  font-size: 13px;
+  color: var(--dark-gold);
+  letter-spacing: 3px;
+  margin-top: 8px;
+}
+
+.intro {
+  max-width: 750px;
+  margin: 25px auto 0;
+  line-height: 2;
+  font-size: 14px;
+}
+
+.countdown-section {
+  background: #fff1f5;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 35px;
+}
+
+.count-box {
+  background: white;
+  border: 1px solid #dfc17d;
+  border-radius: 12px;
+  width: 105px;
+  padding: 20px 10px;
+  box-shadow: 0 5px 18px rgba(130,70,85,0.08);
+}
+
+.count-box span {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  color: var(--dark-pink);
+}
+
+.count-box small {
+  color: var(--dark-gold);
+  font-size: 11px;
+}
+
+.events {
+  background: #fffafa;
+}
+
+.event-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 40px auto 0;
+}
+
+.event-card {
+  background: white;
+  border: 1px solid #dfc17d;
+  border-radius: 15px;
+  padding: 35px 22px;
+  box-shadow: 0 8px 25px rgba(120,50,70,0.07);
+  transition: 0.3s;
+}
+
+.event-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px rgba(120,50,70,0.13);
+}
+
+.event-icon {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.event-card h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--dark-pink);
+  font-size: 23px;
+  margin-bottom: 18px;
+}
+
+.event-card p {
+  font-size: 13px;
+  line-height: 2;
+}
+
+.event-date {
+  color: var(--dark-gold);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.map-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 11px 23px;
+  background: var(--pink);
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.map-btn:hover {
+  background: var(--dark-pink);
+}
+
+.invitation-section {
+  background: #fff1f5;
+}
+
+.invitation-frame {
+  max-width: 550px;
+  margin: 35px auto 0;
+  padding: 12px;
+  border: 3px double var(--gold);
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(100,50,60,0.12);
+}
+
+.invitation-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.gallery {
+  background: #fffafa;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 40px auto 0;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border: 4px solid white;
+  outline: 1px solid var(--gold);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
+}
+
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  background: rgba(0,0,0,0.9);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.lightbox img {
+  max-width: 95%;
+  max-height: 90vh;
+  object-fit: contain;
+  border: 3px solid var(--gold);
+  border-radius: 8px;
+}
+
+.lightbox span {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+.thankyou {
+  background: linear-gradient(135deg, #fff0f4, #fffaf1);
+  border-top: 4px double var(--gold);
+}
+
+.thankyou h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 65px;
+  color: var(--dark-pink);
+  font-weight: normal;
+}
+
+.thankyou p {
+  margin-top: 20px;
+  line-height: 2;
+  font-size: 14px;
+}
+
+footer {
+  background: var(--dark-pink);
+  color: white;
+  text-align: center;
+  padding: 22px;
+  font-size: 12px;
+}
+
+@media(max-width:650px) {
+  header {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .hero {
+    min-height: 540px;
+    padding: 60px 15px;
+  }
+
+  section {
+    padding: 55px 18px;
+  }
+
+  .section-title {
+    font-size: 43px;
+  }
+
+  .count-box {
+    width: 75px;
+    padding: 15px 5px;
+  }
+
+  .count-box span {
+    font-size: 25px;
+  }
+
+  .gallery-grid img {
+    height: 240px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Arun ❤️ Keerthana</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#events">Events</a>
+    <a href="#invitation">Invitation</a>
+    <a href="#gallery">Gallery</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<div class="hero" id="home">
+  <div class="small-title">WE ARE GETTING MARRIED</div>
+
+  <h1>Arun Kumar</h1>
+  <div class="and">&</div>
+  <h1>Keerthana Devi</h1>
+
+  <div class="gold-line"></div>
+
+  <p>
+    Two hearts, one beautiful journey.<br>
+    With the blessings of our families,<br>
+    we invite you to celebrate our wedding.
+  </p>
+
+  <div class="date-text">13 DECEMBER 2026</div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2 class="section-title">Our Special Day</h2>
+  <div class="section-subtitle">A BEAUTIFUL BEGINNING</div>
+
+  <div class="gold-line"></div>
+
+  <p class="intro">
+    With the blessings of Almighty and our beloved families,
+    we are delighted to invite you to share our happiness
+    as we begin a new chapter of love, friendship and togetherness.
+    Your presence and blessings will make our celebration
+    even more special.
+  </p>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="countdown-section">
+  <h2 class="section-title">Countdown to Our Wedding</h2>
+  <div class="section-subtitle">THE BIG DAY IS COMING</div>
+
+  <div class="countdown">
+    <div class="count-box">
+      <span id="days">00</span>
+      <small>DAYS</small>
+    </div>
+
+    <div class="count-box">
+      <span id="hours">00</span>
+      <small>HOURS</small>
+    </div>
+
+    <div class="count-box">
+      <span id="minutes">00</span>
+      <small>MINUTES</small>
+    </div>
+
+    <div class="count-box">
+      <span id="seconds">00</span>
+      <small>SECONDS</small>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="events" id="events">
+  <h2 class="section-title">Wedding Celebrations</h2>
+  <div class="section-subtitle">JOIN US FOR THE CELEBRATION</div>
+
+  <div class="event-container">
+
+    <!-- ENGAGEMENT -->
+    <div class="event-card">
+      <div class="event-icon">💍</div>
+      <h3>Engagement</h3>
+      <p class="event-date">12 December 2026</p>
+      <p>Saturday</p>
+      <p>6:00 PM – 8:00 PM</p>
+      <p><strong>Venue:</strong><br>
+      Thottathu Illam,<br>
+      Solainagar, A. Vellodu.</p>
+
+      <a class="map-btn"
+         href="https://maps.app.goo.gl/wTwuXew7S2fsWxNd7?g_st=aw"
+         target="_blank">
+         View Location
+      </a>
+    </div>
+
+    <!-- WEDDING -->
+    <div class="event-card">
+      <div class="event-icon">💒</div>
+      <h3>Wedding</h3>
+      <p class="event-date">13 December 2026</p>
+      <p>Sunday</p>
+      <p>Wedding Time: As per Invitation</p>
+      <p><strong>Venue:</strong><br>
+      Chinnathambi Mahal,<br>
+      M.M. Kovilur Pirivu.</p>
+
+      <a class="map-btn"
+         href="https://maps.app.goo.gl/dERERYk3tiFCfNEt8?g_st=aw"
+         target="_blank">
+         View Location
+      </a>
+    </div>
+
+    <!-- RECEPTION -->
+    <div class="event-card">
+      <div class="event-icon">🎉</div>
+      <h3>Reception</h3>
+      <p class="event-date">13 December 2026</p>
+      <p>Sunday</p>
+      <p>12:00 PM – 3:00 PM</p>
+      <p><strong>Venue:</strong><br>
+      Thottathu Illam,<br>
+      Solainagar, A. Vellodu.</p>
+
+      <a class="map-btn"
+         href="https://maps.app.goo.gl/wTwuXew7S2fsWxNd7?g_st=aw"
+         target="_blank">
+         View Location
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- INVITATION IMAGE -->
+<section class="invitation-section" id="invitation">
+  <h2 class="section-title">Wedding Invitation</h2>
+  <div class="section-subtitle">YOU ARE CORDIALLY INVITED</div>
+
+  <div class="invitation-frame">
+    <!-- Replace this image with your invitation card -->
+    <img src="inv.jpeg"
+         alt="Arun Kumar and Keerthana Devi Wedding Invitation">
+  </div>
+</section>
+
+<!-- PHOTO GALLERY -->
+<section class="gallery" id="gallery">
+  <h2 class="section-title">Our Memories</h2>
+  <div class="section-subtitle">A COLLECTION OF BEAUTIFUL MOMENTS</div>
+
+  <div class="gallery-grid">
+
+    <!-- Replace with your own photos -->
+    <img src="1.jpeg" alt="Our Memory 1" onclick="openImage(this)">
+    <img src="2.jpeg" alt="Our Memory 2" onclick="openImage(this)">
+    <img src="3.jpeg" alt="Our Memory 3" onclick="openImage(this)">
+    <img src="4.jpeg" alt="Our Memory 4" onclick="openImage(this)">
+    <img src="5.jpeg" alt="Our Memory 5" onclick="openImage(this)">
+    <img src="6.jpeg" alt="Our Memory 6" onclick="openImage(this)">
+
+  </div>
+</section>
+
+<!-- IMAGE LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeImage()">
+  <span>&times;</span>
+  <img id="lightboxImage" src="" alt="Gallery Image">
+</div>
+
+<!-- THANK YOU -->
+<section class="thankyou">
+  <h2>Thank You</h2>
+
+  <div class="gold-line"></div>
+
+  <p>
+    Your presence, love and blessings<br>
+    mean the world to us.<br><br>
+    With Love,<br>
+    <strong>Arun Kumar & Keerthana Devi</strong>
+  </p>
+</section>
+
+<footer>
+  Made with ❤️ for Arun Kumar & Keerthana Devi
+  <br>
+  © 2026 Wedding Invitation
+</footer>
+
+<script>
+// Wedding countdown
+// Countdown is set to the beginning of 13 December 2026.
+// Change the time below if you confirm the exact wedding time.
+
+const weddingDate = new Date("December 13, 2026 00:00:00").getTime();
+
+function updateCountdown() {
+  const now = new Date().getTime();
+  const difference = weddingDate - now;
+
+  if (difference <= 0) {
+    document.getElementById("days").innerText = "00";
+    document.getElementById("hours").innerText = "00";
+    document.getElementById("minutes").innerText = "00";
+    document.getElementById("seconds").innerText = "00";
+    return;
+  }
+
+  const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+  const minutes = Math.floor((difference / (1000 * 60)) % 60);
+  const seconds = Math.floor((difference / 1000) % 60);
+
+  document.getElementById("days").innerText = days;
+  document.getElementById("hours").innerText = hours;
+  document.getElementById("minutes").innerText = minutes;
+  document.getElementById("seconds").innerText = seconds;
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// Gallery image popup
+function openImage(image) {
+  document.getElementById("lightboxImage").src = image.src;
+  document.getElementById("lightbox").style.display = "flex";
+}
+
+function closeImage() {
+  document.getElementById("lightbox").style.display = "none";
+}
+</script>
+
+</body>
+</html>
